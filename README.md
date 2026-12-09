@@ -125,16 +125,18 @@ More details for the dataset instruction can be found on our dataset page at [Sm
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1109/TIFS.2023.3237370).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1109/TIFS.2023.3237370) · [Google Scholar](https://scholar.google.com/scholar?q=%22Rethinking+Smart+Contract+Fuzzing%3A+Fuzzing+With+Invocation+Ordering+and+Important+Branch+Revisiting%22)
 
 ```bibtex
 @article{liu2023rethinking,
-  title = {Rethinking Smart Contract Fuzzing: Fuzzing With Invocation Ordering and Important Branch Revisiting},
-  author = {Liu, Zhenguang and Qian, Peng and Yang, Jiaxu and Liu, Lingfeng and Xu, Xiaojun and He, Qinming and Zhang, Xiaosong},
-  journal = {IEEE Transactions on Information Forensics and Security},
-  year = {2023},
-  volume = {18},
-  pages = {1237--1251},
-  doi = {10.1109/TIFS.2023.3237370}
+  title={Rethinking smart contract fuzzing: Fuzzing with invocation ordering and important branch revisiting},
+  author={Liu, Zhenguang and Qian, Peng and Yang, Jiaxu and Liu, Lingfeng and Xu, Xiaojun and He, Qinming and Zhang, Xiaosong},
+  journal={IEEE Transactions on Information Forensics and Security},
+  volume={18},
+  pages={1237--1251},
+  year={2023},
+  publisher={IEEE}
 }
 ```
