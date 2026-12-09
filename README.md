@@ -122,3 +122,19 @@ cd ..
 ## Dataset
 We release the benchmark dataset collected from Etherescan, which contains over 12K Ethereum smart contracts and concerns eight types of vulnerabilities. 
 More details for the dataset instruction can be found on our dataset page at [Smart-Contract-Dataset](https://github.com/Messi-Q/Smart-Contract-Dataset), which is continuously improving.
+
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.1109/TIFS.2023.3237370).
+
+```bibtex
+@article{liu2023rethinking,
+  title = {Rethinking Smart Contract Fuzzing: Fuzzing With Invocation Ordering and Important Branch Revisiting},
+  author = {Liu, Zhenguang and Qian, Peng and Yang, Jiaxu and Liu, Lingfeng and Xu, Xiaojun and He, Qinming and Zhang, Xiaosong},
+  journal = {IEEE Transactions on Information Forensics and Security},
+  year = {2023},
+  volume = {18},
+  pages = {1237--1251},
+  doi = {10.1109/TIFS.2023.3237370}
+}
+```
