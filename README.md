@@ -125,8 +125,6 @@ More details for the dataset instruction can be found on our dataset page at [Sm
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1109/TIFS.2023.3237370) · [Google Scholar](https://scholar.google.com/scholar?q=%22Rethinking+Smart+Contract+Fuzzing%3A+Fuzzing+With+Invocation+Ordering+and+Important+Branch+Revisiting%22)
 
 ```bibtex
